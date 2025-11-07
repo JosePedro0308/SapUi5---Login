@@ -1,0 +1,31 @@
+<mvc:View
+	controllerName="ui5.walkthrough.controller.Main"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc"
+	displayBlock="true">
+        <App class="myAppDemoWT" id="app">
+            <Page class="c2bPageTitle" title="{i18n>homePageTitle}" titleAlignment="Center">
+            <content>
+            <Vbox class="c2bFrmLog">
+                      <Input value="{login>/user}" class="c2bUser" id="inputUser" placeholder="username" liveChange="onInputUserLiveChange"/>
+                      <Input value="{login>/password}" class="c2bPasswrd" id="inputPassword" placeholder="password" type="Password"/>
+
+                    <Button class="BtnStrtt" id="BtnStrt" text="{i18n>BUTTON.Start}" press="onPress" />
+                    <!-- <Button text="Pagina 2" press="Start"/>   -->
+                    <Button text="Pagina 3" press="onToPage3"/>
+
+            </Vbox>
+            </content>
+            </Page>
+
+            <!-- <Page id="Page2" title="{i18n>Page2Title}">
+      <content>
+        <VBox class="PageTeste">
+          <Title text="Teste" />
+          <Button text="Teste" press=".GetOut" />
+        </VBox>
+      </content>
+    </Page> -->
+
+        </App>
+</mvc:View>

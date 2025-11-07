@@ -1,0 +1,53 @@
+<mvc:View
+   controllerName="ui5.walkthrough.controller.Page2"
+   xmlns="sap.m"
+   xmlns:mvc="sap.ui.core.mvc"
+   displayBlock="true">
+   <App class="myAppDemoWT">
+      <Page title="{i18n>TITLE}">
+        <SearchField placeholder="Search" maxLength= "10" showRefreshButton="false" liveChange="liveChange"/> 
+         <Table id="usersTable" items="{usersTable>/Users}"> <!--cammel case-->
+            <columns>
+               <Column>
+                  <header>
+                     <Text text="Name" />
+                  </header>
+               </Column>
+               <Column>
+                  <header>
+                     <Text text="Email" />
+                  </header>
+               </Column>
+               <Column>
+                  <header>
+                     <Text text="Ativo" />
+                  </header>
+               </Column>
+                <Column>
+                  <header>
+                     <Text text="Foto" />
+                  </header>
+               </Column>
+               <Column>
+                  <header>
+                     <Text text="Ações" />
+                  </header>
+               </Column>
+            </columns>
+            <items>
+               <ColumnListItem>
+                  <cells>
+                     <Text text="{usersTable>Nome}" />
+                     <Text text="{usersTable>Email}" />
+                     <CheckBox selected="{usersTable>Ativo}" />
+                     <Image src="{usersTable>Foto}" width="50px" height="50px" />
+                     <Button text="Detalhes" press="onDefaultMessageDialogPress"/>
+                  </cells>
+               </ColumnListItem>
+            </items>
+         </Table>
+         <Button type="Emphasized" text="Back" press="onPress"/>
+      </Page>
+      
+   </App>
+</mvc:View>

@@ -1,0 +1,37 @@
+html[dir="ltr"] .myAppDemoWT .myCustomButton.sapMBtn {
+   margin-right: 0.125rem
+}
+
+html[dir="rtl"] .myAppDemoWT .myCustomButton.sapMBtn {
+   margin-left: 0.125rem
+}
+
+.myAppDemoWT .myCustomText {
+   display: inline-block;
+   font-weight: bold;
+}
+
+
+.c2bPageTitle .sapMTitle .sapUiSelectable {
+   font-size: medium !important;
+}
+
+.c2bFrmLog {
+   align-items: center;
+   width: 8000px;
+}
+
+.c2bUser{
+  width: 20px;
+}
+
+.c2bPasswrd .c2bUser{
+width: 20px
+}
+
+.BtnCss .sapMBtnInner {
+   background-color: #e60303; /* Green */
+   border: none;
+   color: white;
+   cursor: pointer;
+}

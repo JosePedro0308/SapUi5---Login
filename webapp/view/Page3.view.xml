@@ -1,0 +1,60 @@
+<mvc:View
+   controllerName="ui5.walkthrough.controller.Page3"
+   xmlns="sap.m"
+   xmlns:mvc="sap.ui.core.mvc"
+   displayBlock="true">
+   <App class="myAppDemoWT">
+      <Page title="{i18n>Page3Title}">
+
+      <Button type="Emphasized" text="Back" press="onPress"/>
+
+        <VBox alignItems="Start" class="sapUiSmallMargin" width="300px">
+
+         <Text text="{i18n>Name}" />
+         <Input value="{formModel>/Form/Name}"
+            id="nameInput"
+            class="sapUiSmallMarginBottom"
+            placeholder="Enter name"
+            valueStateText="Name must not be empty. Maximum 10 characters."
+            liveChange="onNameChange" />
+
+        <Text text="{i18n>Email}" />
+        <Input value="{formModel>/Form/Email}"
+            id="emailInput"
+            class="sapUiSmallMarginBottom"
+            placeholder="Enter Email"
+            valueStateText="Name must not be empty"
+            liveChange="onEmailChange" />
+
+        <Text text="{i18n>Age}"/>
+        <Input value="{formModel>/Form/Age}"
+            id="ageInput"
+            type="Number"   
+            class="sapUiSmallMarginBottom"
+            placeholder="Enter Age"
+            liveChange="onAgeChange"
+            valueStateText="Age must be a number between 1 and 120." />
+
+        <Text text="{i18n>Comment}"/>
+        <TextArea value="{formModel>/Form/Comment}"
+            placeholder="Enter Comment"
+            valueStateText="Comment must not exceed 50 characters."
+            growing="false"
+            rows="5"
+            growingMaxLines="6"
+            maxLength="100"
+            type="Text" 
+            />
+        <Button class= "BtnCss" text="{i18n>Submit}" press="onSubmit"/>
+         <Button
+			text="email Popover"
+			press="onOpenPopoverDialog"
+			class="sapUiMediumMargin"
+			ariaHasPopup="Dialog" />
+        
+ </VBox>
+ </Page>
+
+	
+   </App>
+</mvc:View>
